@@ -1,1 +1,1 @@
-Moedas de fácil recebimento
+Moedas fáceis de adquirir
