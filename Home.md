@@ -19,8 +19,8 @@ comprar itens, skins, personagens etc.
 </td>
 </tr>
 <tr>
-<td>
-Hard currency
+<td> 
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Hard-currency">Hard currency</a>
 </td>
 <td>
 Moedas específicas que possuem forte ligação com o dinheiro real e são difíceis de serem
