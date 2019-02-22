@@ -105,7 +105,7 @@ forçando o jogador a olhar a publicidade.
 </tr>
 <tr>
 <td>
-Reward video
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Reward-video">Reward video</a>
 </td>
 <td>
 Vídeo recompensado, corresponde a um tipo de propaganda em vídeo. Dentro de um jogo a
@@ -116,7 +116,7 @@ ou outros itens.
 </tr>
 <tr>
 <td>
-Game distribution
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Game-distribution">Game distribution</a>
 </td>
 <td>
 Refere-se ao incentivo a distribuição do jogo, ou seja, a indução do jogador a convidar amigos
@@ -127,7 +127,7 @@ oportunidades que terá após conseguir isso.
 </tr>
 <tr>
 <td>
-Playable ads
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Playable-ads">Playable ADS</a>
 </td>
 <td>
 Significa anúncios reproduzíveis, que por sua vez são mini jogos nos quais os usuários podem
@@ -137,7 +137,7 @@ experiência ao usuário.
 </tr>
 <tr>
 <td>
-Offerwall
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Offerwall">Offerwall</a>
 </td>
 <td>
 Traduz-se, mural de ofertas, que funcionam como uma mini-loja em seu aplicativo, listando as
