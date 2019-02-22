@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>
-Soft currency
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Soft-currency">Soft currency</a>
 </td>
 <td>
 Tipos de moedas que podem ser facilmente adquiridos sem muito esforço e servem para se
