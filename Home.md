@@ -29,7 +29,7 @@ adquiridas.
 </tr>
 <tr>
 <td>
-Pacote de expansão
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Pacote-de-expans%C3%A3o">Pacote de expansão</a>
 </td>
 <td>
 Extensão do jogo, oferecidos após a o download, esses pacotes em sua maioria são pagos. Ele
@@ -38,7 +38,7 @@ tem como objetivo fornecer novos itens ou fases a determinado jogo.
 </tr>
 <tr>
 <td>
-Itens de vaidade
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Itens-de-vaidade">Itens de vaidade</a>
 </td>
 <td>
 ​Itens wearable (vestível) que podem ser equipados em slots sociais ao lado dos slots Armor e
