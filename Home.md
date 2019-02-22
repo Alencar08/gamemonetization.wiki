@@ -1,4 +1,4 @@
-<center>
+
 <h1>Estratégias de monetização de jogos F2P</h1>
 <table>
 <tr>
@@ -147,4 +147,3 @@ assistir um vídeo, jogar um minijogo, instalar um aplicativo, entre outras.
 </td>
 </tr>
 </table>
-</center>
