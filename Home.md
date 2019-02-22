@@ -47,7 +47,7 @@ Acessórios no inventário de um personagem. Usá-los mudará a aparência de um
 </tr>
 <tr>
 <td>
-Aceleradores
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Aceleradores">Aceleradores</a>
 </td>
 <td>
 Modo de aceleração usado em jogos para que o progresso seja mais rápido em construções
@@ -56,7 +56,7 @@ e aprimoramentos.
 </tr>
 <tr>
 <td>
-Energia
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Energia">Energia</a>
 </td>
 <td>
 Utilizada para definir quantas partidas o usuário poderá jogar. Mais aplicados em jogos de
@@ -65,7 +65,7 @@ fases, onde cada fase cobrará uma certa quantia de energia.
 </tr>
 <tr>
 <td>
-Mecânica de apostas
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Mec%C3%A2nica-de-apostas">Mecânica de apostas</a>
 </td>
 <td>
 Encorajam ou exigem que os jogadores apostem dinheiro real ou do jogo para a obtenção de
@@ -74,7 +74,7 @@ recompensas como itens, moedas (soft currency ou hard currency), descontos entre
 </tr>
 <tr>
 <td>
-Sistemas de recompensas
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Sistema-de-recompensas">Sistema de recompensas</a>
 </td>
 <td>
 Estratégia que possui forte ligação com a retenção do jogador dentro do jogo. Ela tem como
@@ -85,7 +85,7 @@ em dinheiro.
 </tr>
 <tr>
 <td>
-ADS banner
+<a href="https://github.com/Alencar08/gamemonetization/wiki/ADS-banner">ADS banner</a>
 </td>
 <td>
 Forma de divulgação de um site, App, ou jogo a partir de uma imagem que pode ser: GIF, JPG,
@@ -96,7 +96,7 @@ no topo.
 </tr>
 <tr>
 <td>
-ADS interstitial
+<a href="https://github.com/Alencar08/gamemonetization/wiki/ADS-interstitial">ADS interstitial</a>
 </td>
 <td>
 Tipo de propaganda na qual o anúncio cobre completamente a tela do jogo, interferindo-o e
