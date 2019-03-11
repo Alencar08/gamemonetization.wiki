@@ -1,3 +1,3 @@
-Vídeo recompensado, corresponde a um tipo de propaganda em vídeo. Dentro de um jogo a estratégia referente tenta induzir o usuário a assisti-la, proporcionando a ele um incentivo, no caso, oferecendo hard currency, soft currency ou outros itens.
+Vídeos em que o jogador tem a opção de acessa-lo para a obtenção de moedas Soft Currency, Hard currency ou continuar numa partida. Essa estratégia contribui para manter jogadores on-line, tendo assim um maior tempo de desenvolver outras estratégias de monetização presentes no jogo. 
 
 ![Reward video](https://www.chartboost.com/wp-content/uploads/2017/08/bitcoinbillionaire.png)
