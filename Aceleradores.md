@@ -1,1 +1,1 @@
-.
+Utilizam dinheiro do jogo ou da vida real para acelerar processos de construção do game. Utilizam, muitas das vezes, hard currency para incentivar a compra destas.
