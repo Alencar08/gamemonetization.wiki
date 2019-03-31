@@ -1,1 +1,1 @@
-.
+Usada como convite para novos jogadores através de redes sociais em tronca de recompensas  incentivando assim a curiosidade de novos jogdores para o convite efetuado.
