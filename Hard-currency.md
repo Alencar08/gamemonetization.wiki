@@ -1,1 +1,1 @@
-.
+Moedas de difícil obtenção no jogo. Podem ser obtidas em missões, entradas frequentes ou compra com dinheiro real. São usadas para comprar itens de vaidade mais enfeitados ou usados para acelerar processos.
