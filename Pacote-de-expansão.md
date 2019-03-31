@@ -1,1 +1,1 @@
-.
+Extensão do jogo, oferecidos após a o download, esses pacotes em sua maioria são pagos. Ele tem como objetivo fornecer novos itens ou fases a determinado jogo.
