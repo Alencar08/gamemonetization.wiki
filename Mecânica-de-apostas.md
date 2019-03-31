@@ -1,1 +1,1 @@
-.
+Estratégia que usa a sorte do jogador apostando em uma lista de itens aleatórios raros ou não.
