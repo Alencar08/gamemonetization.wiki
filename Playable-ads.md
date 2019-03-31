@@ -1,1 +1,1 @@
-.
+Espécie de publicidade que apresenta um demo jogável do jogo ou aplicativo que foi apresentado na propaganda variando entre alguns segundos de publicidade.
