@@ -1,1 +1,1 @@
-.
+Itens que suprem a questão vestuária do jogador. Geralmente, são compradas com moedas hard currency ou dinheiro real; e têm as melhores fantasias para as personagens.
