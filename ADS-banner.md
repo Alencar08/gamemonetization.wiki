@@ -1,1 +1,2 @@
 Propagandas em formato de faixa que ficam localizadas na parte inferior ou superior da tela do dispositivo apresentando anúncios de diversos produtos e até mesmo outros jogos e aplicativos.
+![hah](https://raw.githubusercontent.com/Alencar08/gamemonetization/master/adsbanner.png)
