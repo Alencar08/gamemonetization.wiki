@@ -1,5 +1,8 @@
-
 <h1>Estratégias de monetização de jogos F2P</h1>
+As estratégias de monetização são maneiras pelas quais jogos gratuitos ganham dinheiro. Existe uma grande variedade de estratégias que foram catalogadas e formalizadas pela nossa equipe. Buscando dessa forma, simplificar o trabalho dos desenvolvedores.
+Este formulário, por exemplo, foi criado com o objetivo de extrair as estratégias de qualquer jogo. Tendo em mente que os jogos considerados mais retáveis possuem táticas semelhantes.
+
+
 <table>
 <tr>
 <td>
