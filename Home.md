@@ -149,6 +149,14 @@ Dentre as tarefas que podem ser apresentadas, temos:
 assistir um vídeo, jogar um minijogo, instalar um aplicativo, entre outras.
 </td>
 </tr>
+<tr>
+<td>
+<a href="https://github.com/Alencar08/lootbox/wiki/Pacote-de-expans%C3%A3o">Loot box</a>
+</td>
+<td>
+"caixas" com itens aleatórios que podem ser utilizados dentro ou fora de uma partida competitiva ou etc.
+</td>
+</tr>
 </table>
  Foi-se utilizado um formulário para a extração dos jogos escolhidos:
 <a href="https://docs.google.com/forms/d/1XWo0ReOIs_WCSCrYagt2EZKba-phiJdGbUlYSCkhOOA/edit?ts=5b4ab753">Formulário</a>
