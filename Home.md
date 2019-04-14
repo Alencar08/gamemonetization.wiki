@@ -147,3 +147,5 @@ assistir um vídeo, jogar um minijogo, instalar um aplicativo, entre outras.
 </td>
 </tr>
 </table>
+ Foi-se utilizado um formulário para a extração dos jogos escolhidos:
+<a href="https://docs.google.com/forms/d/1XWo0ReOIs_WCSCrYagt2EZKba-phiJdGbUlYSCkhOOA/edit?ts=5b4ab753">Formulário</a>
