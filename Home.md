@@ -151,7 +151,7 @@ assistir um vídeo, jogar um minijogo, instalar um aplicativo, entre outras.
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Alencar08/lootbox/wiki/Pacote-de-expans%C3%A3o">Loot box</a>
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Loot-box">Loot box</a>
 </td>
 <td>
 "caixas" com itens aleatórios que podem ser utilizados dentro ou fora de uma partida competitiva ou etc.
