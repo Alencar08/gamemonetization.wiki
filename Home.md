@@ -31,7 +31,7 @@ acquired.
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Alencar08/gamemonetization/wiki/Pacote-de-expans%C3%A3o">Expansion Pack</a>
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Expansion-Packs">Expansion Pack</a>
 </td>
 <td>
 Extension of the game, offered after the download, these packages are mostly paid. He
@@ -40,7 +40,7 @@ aims to provide new items or phases to a given game.
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Alencar08/gamemonetization/wiki/Itens-de-vaidade">Vanity items</a>
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Vanity-items">Vanity items</a>
 </td>
 <td>
 Wearable items that can be equipped in social slots alongside Armor slots and
@@ -49,7 +49,7 @@ Accessories in a character's inventory. Using them will change the appearance of
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Alencar08/gamemonetization/wiki/Aceleradores">Accelerators</a>
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Accelerators">Accelerators</a>
 </td>
 <td>
 Acceleration mode used in games to make progress faster in buildings
@@ -58,7 +58,7 @@ and enhancements.
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Alencar08/gamemonetization/wiki/Energia">Energy</a>
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Energy">Energy</a>
 </td>
 <td>
 Used to define how many matches the user can play. More applied in games of
@@ -67,7 +67,7 @@ phases, where each phase will charge a certain amount of energy.
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Alencar08/gamemonetization/wiki/Mec%C3%A2nica-de-apostas">Betting mechanics</a>
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Betting-mechanics">Betting mechanics</a>
 </td>
 <td>
 Encourage or require players to bet real money or play money to get
@@ -76,7 +76,7 @@ rewards such as items, currencies (soft currency or hard currency), discounts am
 </tr>
 <tr>
 <td>
-<a href="https://github.com/Alencar08/gamemonetization/wiki/Sistema-de-recompensas">Rewards System</a>
+<a href="https://github.com/Alencar08/gamemonetization/wiki/Reward-system">Rewards System</a>
 </td>
 <td>
 Strategy that has strong connection with the retention of the player inside the game. She has as
