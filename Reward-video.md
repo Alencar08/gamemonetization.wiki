@@ -1,3 +1,3 @@
 Vídeos em que o jogador tem a opção de acessa-lo para a obtenção de moedas Soft Currency, Hard currency ou continuar numa partida. Essa estratégia contribui para manter jogadores on-line, tendo assim um maior tempo de desenvolver outras estratégias de monetização presentes no jogo. 
 
-![Reward video](https://github.com/Alencar08/gamemonetization/blob/9a9806e52fe058dccbb1fe61d378c57b8b70d1f6/Reward%20video.png?raw=true)
+![Reward video](https://github.com/Alencar08/gamemonetization/blob/86d1d7d546dd0d38ea39fb0dec0c00ba9985145a/Reward%20video.png?raw=true)
