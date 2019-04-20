@@ -1,3 +1,3 @@
-Utilizada como uma espécie de passe, determinando quantas vezes o jogador pode realizar determinada ação afim de incentivar o jogador a continuar jogando e ultilizar dinheiro real em compras para agilizar a obtenção da energia necessária.
+Used as a kind of pass, determining how many times the player can perform certain action in order to encourage the player to continue playing and use real money in purchases to expedite the necessary energy.
 
 ![energia](https://github.com/Alencar08/gamemonetization/blob/86d1d7d546dd0d38ea39fb0dec0c00ba9985145a/Energia.png?raw=true)
