@@ -1,2 +1,2 @@
 Moedas de difícil obtenção no jogo. Podem ser obtidas em missões, entradas frequentes ou compra com dinheiro real. São usadas para comprar itens de vaidade mais enfeitados ou usados para acelerar processos.
-![hard](https://github.com/Alencar08/gamemonetization/blob/a98045c7b7f2d7b68b17514a3514d57666bca62e/aceleradores.png?raw=true)
+![hard](https://github.com/Alencar08/gamemonetization/blob/9a9806e52fe058dccbb1fe61d378c57b8b70d1f6/Hard%20Currency.png?raw=true)
