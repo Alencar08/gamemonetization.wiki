@@ -1,15 +1,14 @@
-<h1>Estratégias de monetização de jogos F2P</h1>
-As estratégias de monetização são maneiras pelas quais jogos gratuitos ganham dinheiro. Existe uma grande variedade de estratégias que foram catalogadas e formalizadas pela nossa equipe. Buscando dessa forma, simplificar o trabalho dos desenvolvedores.
-Este formulário, por exemplo, foi criado com o objetivo de extrair as estratégias de qualquer jogo. Tendo em mente que os jogos considerados mais retáveis possuem táticas semelhantes.
-
+<h1>Strategies for monetization of F2P games</h1>
+Monetization strategies are ways in which free games make money. There is a wide variety of strategies that have been cataloged and formalized by our team. Seeking in this way, simplify the work of the developers.
+This form, for example, was created with the goal of extracting strategies from any game. Keeping in mind that games considered more tactile have similar tactics.
 
 <table>
 <tr>
 <td>
-<strong>Estratégia</strong>
+<strong>Strategy</strong>
 </td>
 <td>
-<strong>Definição</strong>
+<strong>Definition</strong>
 </td>
 </tr>
 <tr>
@@ -17,8 +16,8 @@ Este formulário, por exemplo, foi criado com o objetivo de extrair as estratég
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Soft-currency">Soft currency</a>
 </td>
 <td>
-Tipos de moedas que podem ser facilmente adquiridos sem muito esforço e servem para se
-comprar itens, skins, personagens etc.
+Types of coins that can be easily purchased without too much effort and serve to
+buy items, skins, characters etc.
 </td>
 </tr>
 <tr>
@@ -26,8 +25,8 @@ comprar itens, skins, personagens etc.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Hard-currency">Hard currency</a>
 </td>
 <td>
-Moedas específicas que possuem forte ligação com o dinheiro real e são difíceis de serem
-adquiridas.
+Specific currencies that have strong links to real money and are difficult to
+acquired.
 </td>
 </tr>
 <tr>
@@ -35,8 +34,8 @@ adquiridas.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Pacote-de-expans%C3%A3o">Pacote de expansão</a>
 </td>
 <td>
-Extensão do jogo, oferecidos após a o download, esses pacotes em sua maioria são pagos. Ele
-tem como objetivo fornecer novos itens ou fases a determinado jogo.
+Extension of the game, offered after the download, these packages are mostly paid. He
+aims to provide new items or phases to a given game.
 </td>
 </tr>
 <tr>
@@ -44,8 +43,8 @@ tem como objetivo fornecer novos itens ou fases a determinado jogo.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Itens-de-vaidade">Itens de vaidade</a>
 </td>
 <td>
-​Itens wearable (vestível) que podem ser equipados em slots sociais ao lado dos slots Armor e
-Acessórios no inventário de um personagem. Usá-los mudará a aparência de um personagem.
+Wearable items that can be equipped in social slots alongside Armor slots and
+Accessories in a character's inventory. Using them will change the appearance of a character.
 </td>
 </tr>
 <tr>
@@ -53,8 +52,8 @@ Acessórios no inventário de um personagem. Usá-los mudará a aparência de um
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Aceleradores">Aceleradores</a>
 </td>
 <td>
-Modo de aceleração usado em jogos para que o progresso seja mais rápido em construções
-e aprimoramentos.
+Acceleration mode used in games to make progress faster in buildings
+and enhancements.
 </td>
 </tr>
 <tr>
@@ -62,8 +61,8 @@ e aprimoramentos.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Energia">Energia</a>
 </td>
 <td>
-Utilizada para definir quantas partidas o usuário poderá jogar. Mais aplicados em jogos de
-fases, onde cada fase cobrará uma certa quantia de energia.
+Used to define how many matches the user can play. More applied in games of
+phases, where each phase will charge a certain amount of energy.
 </td>
 </tr>
 <tr>
@@ -71,8 +70,8 @@ fases, onde cada fase cobrará uma certa quantia de energia.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Mec%C3%A2nica-de-apostas">Mecânica de apostas</a>
 </td>
 <td>
-Encorajam ou exigem que os jogadores apostem dinheiro real ou do jogo para a obtenção de
-recompensas como itens, moedas (soft currency ou hard currency), descontos entre outras.
+Encourage or require players to bet real money or play money to get
+rewards such as items, currencies (soft currency or hard currency), discounts among others.
 </td>
 </tr>
 <tr>
@@ -80,10 +79,10 @@ recompensas como itens, moedas (soft currency ou hard currency), descontos entre
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Sistema-de-recompensas">Sistema de recompensas</a>
 </td>
 <td>
-Estratégia que possui forte ligação com a retenção do jogador dentro do jogo. Ela tem como
-objetivo oferecer um sistema de recompensas diários,
-onde a cada dia que o usuário adentrar o jogo, ele receberá um determinado item ou quantia
-em dinheiro.
+Strategy that has strong connection with the retention of the player inside the game. She has as
+objective to offer a system of daily rewards,
+where each day that the user enters the game, he will receive a certain item or amount
+in cash.
 </td>
 </tr>
 <tr>
@@ -91,10 +90,10 @@ em dinheiro.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/ADS-banner">ADS banner</a>
 </td>
 <td>
-Forma de divulgação de um site, App, ou jogo a partir de uma imagem que pode ser: GIF, JPG,
-etc. Geralmente a empresa criadora paga para ser divulgada nesses Apps. A dimensão mais
-usada para banners ADs é 480x60, ele podem se posicionar em vários lugares, o mais comum é
-no topo.
+Form of disclosure of a website, App, or game from an image that can be: GIF, JPG,
+etc. Usually the creative company pays to be disclosed in these Apps. The most
+used for ADs banners is 480x60, it can position itself in several places, the most common is
+on the top.
 </td>
 </tr>
 <tr>
@@ -102,8 +101,8 @@ no topo.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/ADS-interstitial">ADS interstitial</a>
 </td>
 <td>
-Tipo de propaganda na qual o anúncio cobre completamente a tela do jogo, interferindo-o e
-forçando o jogador a olhar a publicidade.
+Type of advertisement in which the ad completely covers the game screen, interfering with it, and
+forcing the player to look at advertising.
 </td>
 </tr>
 <tr>
@@ -111,10 +110,10 @@ forçando o jogador a olhar a publicidade.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Reward-video">Reward video</a>
 </td>
 <td>
-Vídeo recompensado, corresponde a um tipo de propaganda em vídeo. Dentro de um jogo a
-estratégia referente tenta induzir o usuário a
-assisti-la, proporcionando a ele um incentivo, no caso, oferecendo hard currency, soft currency
-ou outros itens.
+Video rewarded, corresponds to one kind of video advertisement. In a game a
+strategy tries to induce the user to
+assisting her, providing him with an incentive, in this case, offering hard currency, soft currency
+or other items.
 </td>
 </tr>
 <tr>
@@ -122,10 +121,10 @@ ou outros itens.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Game-distribution">Game distribution</a>
 </td>
 <td>
-Refere-se ao incentivo a distribuição do jogo, ou seja, a indução do jogador a convidar amigos
-para jogar. Em diversos jogos essa estratégia é utilizada, porém quase nunca notada. Ela induz o
-jogador a mandar convites à seus amigos oferecendo-lhe uma recompensa ou o incentiva com as
-oportunidades que terá após conseguir isso.
+Refers to the incentive to distribute the game, ie inducing the player to invite friends
+to play. In several games this strategy is used, but almost never noticed. It induces the
+player to send invitations to his friends by offering him a reward or encourages him to
+opportunities you will have after achieving this.
 </td>
 </tr>
 <tr>
@@ -133,9 +132,9 @@ oportunidades que terá após conseguir isso.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Playable-ads">Playable ADS</a>
 </td>
 <td>
-Significa anúncios reproduzíveis, que por sua vez são mini jogos nos quais os usuários podem
-experimentar antes de decidirem instalar. Eles são sempre agradáveis, proporcionam uma boa
-experiência ao usuário.
+It means playable ads, which in turn are mini games in which users can
+try before you decide to install. They are always nice, they provide a good
+experience.
 </td>
 </tr>
 <tr>
@@ -143,10 +142,10 @@ experiência ao usuário.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Offerwall">Offerwall</a>
 </td>
 <td>
-Traduz-se, mural de ofertas, que funcionam como uma mini-loja em seu aplicativo, listando as
-tarefas que os usuários podem concluir em troca de receber recompensas no aplicativo.
-Dentre as tarefas que podem ser apresentadas, temos:
-assistir um vídeo, jogar um minijogo, instalar um aplicativo, entre outras.
+It is translated, offer wall, which works as a mini-store in your application, listing the
+tasks that users can complete in exchange for receiving in-app rewards.
+Among the tasks that can be presented, we have:
+watch a video, play a minigame, install an application, and more.
 </td>
 </tr>
 <tr>
@@ -154,9 +153,9 @@ assistir um vídeo, jogar um minijogo, instalar um aplicativo, entre outras.
 <a href="https://github.com/Alencar08/gamemonetization/wiki/Loot-box">Loot box</a>
 </td>
 <td>
-"caixas" com itens aleatórios que podem ser utilizados dentro ou fora de uma partida competitiva ou etc.
+"boxes" with random items that can be used inside or outside a competitive match or etc.
 </td>
 </tr>
 </table>
- Foi-se utilizado um formulário para a extração dos jogos escolhidos:
+A form for extracting the chosen games was used:
 <a href="https://docs.google.com/forms/d/1XWo0ReOIs_WCSCrYagt2EZKba-phiJdGbUlYSCkhOOA/edit?ts=5b4ab753">Formulário</a>
